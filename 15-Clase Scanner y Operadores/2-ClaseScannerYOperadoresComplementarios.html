@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    Actividad: Ejercicios Complementarios
+    ✨ Estos ejercicios son de tipo complementario. Esto quiere decir que te ayudará a avanzar en profundidad en el tema
+    visto. Te recomendamos intentar con tu equipo trabajar al menos uno de ellos.
+
+    1. Verificación de Edad
+
+    Pide al usuario que ingrese su año de nacimiento y almacena el dato en una variable previamente declarada llamada
+    añoNacimiento.
+
+    Declara una variable del tipo Constante llamado ANIOACTUAL con el año actual.
+
+    Calcula la edad actual del usuario, considerando que la cuenta sería ANIOACTUAL - añoNacimiento. Almacena el dato en
+    una variable llamada calculoEdad.
+
+    Determina si el usuario es mayor de edad (tener 18 años o más) y muestra un mensaje apropiado. <br><br>
+    <button type="submit" onclick="ejercicioComplementario1()">ejercicio complementario 1</button>
+
+    💡Al declarar la variable del tipo constante, recuerda las convenciones recomendadas para hacerlo.
+
+    2. Calculadora de Área y Perímetro:
+
+    Pide al usuario que ingrese el valor de la base y de la altura de un rectángulo.
+
+    Almacena estos valores en variables previamente declaradas llamadas baseRectangulo y alturaRectangulo,
+    respectivamente.
+
+    Calcula y almacena el perímetro del rectángulo utilizando la fórmula: Perímetro = 2 × base + 2 × altura.
+
+    Muestra el resultado del perímetro por consola junto con un mensaje adecuado.
+
+    Calcula y almacena el área del rectángulo utilizando la fórmula: Área = base × altura.
+
+    Muestra el resultado del área por consola junto con un mensaje adecuado.
+
+    💡 Recuerda: Al declarar las variables, ten en cuenta si los valores ingresados por el usuario pueden ser decimales.
+    En tal caso, debes utilizar variables de tipo flotante o doble para garantizar una precisión decimal adecuada.
+    <script>
+
+        // 1. Verificación de Edad
+
+        // Pide al usuario que ingrese su año de nacimiento y almacena el dato en una variable previamente declarada llamada
+        // añoNacimiento.
+
+        // Declara una variable del tipo Constante llamado ANIOACTUAL con el año actual.
+
+        // Calcula la edad actual del usuario, considerando que la cuenta sería ANIOACTUAL - añoNacimiento. Almacena el dato en
+        // una variable llamada calculoEdad.
+
+        // Determina si el usuario es mayor de edad (tener 18 años o más) y muestra un mensaje apropiado.
+
+        // 💡Al declarar la variable del tipo constante, recuerda las convenciones recomendadas para hacerlo.
+
+        function ejercicioComplementario1() {
+            let anioNacimiento = Number(prompt("Ingrese su año de nacimiento."));
+
+            while (isNaN(anioNacimiento) || anioNacimiento > 2026) {
+
+                anioNacimiento = Number(prompt("Error: Ingrese su año de nacimiento."));
+            }
+
+            const anioActual = 2026;
+
+            let calculoEdad = 0;
+
+
+            function calcularEdad(AnoNacimiento, AnioActual) {
+                calculoEdad = AnioActual - anioNacimiento
+
+            }
+
+            calcularEdad(anioNacimiento, anioActual);
+
+            if (calculoEdad >= 18) {
+                alert(`Usted es mayor. Su edad es ${calculoEdad} años`);
+
+            } else (
+                alert(`Usted es menor. Su edad es ${calculoEdad} años`)
+
+            );
+        }
+    </script>
+</body>
+
+</html>
